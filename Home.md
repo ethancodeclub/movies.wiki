@@ -10,4 +10,49 @@ George Of The Jungle
 
 The Incredibles
 
+Lilo & Stitch
+
+Flushed Away
+
+Mr Bean
+
+Cloudy with a chance of Meatballs
+
+Dispicable Me 2
+
+The Croods
+
+Aladin
+
+The Smurfs
+
+SpongeBob
+
+Horrid Henry
+
+Monsters Ink
+
+Nanny Mcphee
+
+Madagascar
+
+The Reef
+
+The Little Rascals
+
+Horton Hears A Who!
+
+Finding Nemo
+
+Wallace & Gromit
+
+Valiant
+
+Shrek
+
+epic
+
+The Pirates in an adventure with Sientists!
+
+Garfield the movie
 
